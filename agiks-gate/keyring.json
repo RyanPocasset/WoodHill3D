@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "kit": "1.1.0",
+ "site": "woodhill3d",
+ "build": "870ab623b1dfb97b",
+ "created": "2026-12-19T17:04:12.331Z",
+ "partners": {
+  "17201d716622f5ed5a8a95c8277e969414f4d03308ab408b4b184cabdb8c00b9": {
+   "salt": "Gmw7nKwT9nZA8iaYx2kauA==",
+   "iter": 600000,
+   "epk": "6ylJ8fPlzA3Hf4uBMAcxoVHkRNH1h9csyMLhK6npWxQ=",
+   "iv": "g8p/AAkv8iwPFGnQ",
+   "ct": "5HyFX4+lQwVqauO6/OwWulmrvfk4rk5tzf9EGU7g12dToH1FaWNP4UzICnpRA6c1F4R4O+i11kd1hSZtSoR1WppThAOaQev493gerZnTteGByoNSogXkoBnfZ+oBwo7RqYR7vWcgc6dfiTyoKa5csBY="
+  }
+ }
+}
